@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[oc]
+*.egg-info/
+build/
+dist/
+wheels/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.pyright/
+
+# Virtual environments
+.venv/
+venv/
+
+# Local config and generated state
+.env
+.env.*
+!.env.example
+data/
+data*/
+tmp/
+.tmp/
+reports/
+eval/
+chunker_previews/
+.yachiyo/
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/

@@ -1,0 +1,71 @@
+{
+  "cases": [
+    {
+      "id": "b_type_procedure_falls_back_to_definition",
+      "question": "如何进行B类评定",
+      "top_k": 8,
+      "scope": "local",
+      "hops": 3,
+      "expect": {
+        "primary_view": "section_summary",
+        "facet_resolved": "source",
+        "source_sections_include": ["2.5"],
+        "source_sections_exclude": ["B.15", "A7"],
+        "rendered_contains": ["按测量不确定度的 B 类评定"],
+        "rendered_excludes": ["用不同于测量不确定度 A 类评定的方法对测量不确定度分量进行的评定"]
+      }
+    },
+    {
+      "id": "b_type_condition_falls_back_to_definition",
+      "question": "B类评定什么时候适用",
+      "top_k": 8,
+      "scope": "local",
+      "hops": 3,
+      "expect": {
+        "primary_view": "section_summary",
+        "facet_resolved": "source",
+        "source_sections_include": ["2.5"],
+        "source_sections_exclude": ["B.14", "B.15", "A7"],
+        "rendered_contains": ["按测量不确定度的 B 类评定"],
+        "rendered_excludes": ["用不同于测量不确定度 A 类评定的方法对测量不确定度分量进行的评定"]
+      }
+    },
+    {
+      "id": "determine_measurand_procedure",
+      "question": "如何确定被测量",
+      "top_k": 8,
+      "scope": "local",
+      "hops": 3,
+      "expect": {
+        "primary_view": "procedure",
+        "facet_resolved": "procedure",
+        "source_sections_include": ["3.3"],
+        "rendered_contains": ["规定被测量、测量范围和所需的不确定度"]
+      }
+    },
+    {
+      "id": "measurement_uncertainty_definition_full_scope",
+      "question": "什么是测量不确定度",
+      "top_k": 8,
+      "scope": "full",
+      "hops": 3,
+      "expect": {
+        "primary_view": "concept_definition",
+        "facet_resolved": "definition",
+        "source_sections_include": ["2.1"],
+        "rendered_contains": ["与测量结果相关联的参数"]
+      }
+    },
+    {
+      "id": "quantify_uncertainty_current_landing",
+      "question": "量化不确定度",
+      "top_k": 8,
+      "scope": "local",
+      "hops": 3,
+      "expect": {
+        "source_sections_include": ["7.1"],
+        "rendered_contains": ["量化这些来源所产生的不确定度"]
+      }
+    }
+  ]
+}
